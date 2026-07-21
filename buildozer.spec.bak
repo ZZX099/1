@@ -1,0 +1,109 @@
+[app]
+
+# (str) Title of your application
+title = McSLock
+
+# (str) Package name
+package.name = mcslock
+
+# (str) Package domain (needed for android/ios packaging)
+package.domain = org.zorg
+
+# (str) Source code where the main.py live
+source.dir = .
+
+# (list) Source files to include (let empty to include all the files)
+source.include_exts = py,png,jpg,kv,atlas
+
+# (list) Application requirements
+requirements = python3,kivy,kivymd
+
+# (str) Application versioning (method 1)
+version = 3.0
+
+# (list) Permissions
+android.permissions = INTERNET, WRITE_EXTERNAL_STORAGE, READ_EXTERNAL_STORAGE
+
+# (bool) Indicate whether the app should be fullscreen or not
+fullscreen = 0
+
+# (str) Android logcat filters to use
+# logcat_filters = *:S python:D
+
+# (str) Android architecture to build for, choices: armeabi-v7a, arm64-v8a, x86, x86_64
+android.arch = arm64-v8a
+
+# (str) Supported Android API levels
+android.api = 31
+
+# (int) Minimum API level
+android.minapi = 21
+
+# (str) Java SDK path (autodetected by default)
+# android.sdk_path = 
+
+# (str) Android NDK path (autodetected by default)
+# android.ndk_path = 
+
+# (list) Android permissions
+# android.permissions = INTERNET
+
+# (bool) Enable AndroidX support
+android.use_androidx = True
+
+# (str) Android keystore (if you want to sign)
+# android.keystore = mykeystore.keystore
+# android.keystore_alias = myalias
+
+# (str) Android key password (if using keystore)
+# android.keystore_password = 
+
+# (str) Android key alias password (if using keystore)
+# android.keystore_alias_password = 
+
+# (bool) Allow loading of external APK files
+# android.allow_backup = True
+
+# (list) Android extra dependencies
+# android.add_src =
+
+# (list) Android extra libraries to include
+# android.add_libs =
+
+# (list) Gradle dependencies to add
+# android.gradle_dependencies =
+
+# (bool) Use Gradle instead of Ant
+android.gradle_dependencies = 'com.google.android.material:material:1.5.0'
+
+# (bool) Enable Android debug build
+# android.debug = False
+
+# (list) Python packages not in the requirements (e.g., for custom builds)
+# android.p4a_extra_args = --requirements=...
+
+[buildozer]
+
+# (int) Log level (0=error, 1=warning, 2=info, 3=debug)
+log_level = 2
+
+# (str) Path to buildozer-wrangler (if you want to use it)
+# buildozer_wrangler_path =
+
+# (str) Path to SDK (autodetect)
+# sdk_path =
+
+# (str) Path to NDK (autodetect)
+# ndk_path =
+
+# (str) Path to Ant (autodetect)
+# ant_path =
+
+# (bool) Use the host Python for packaging (development only)
+# use_host_python = False
+
+# (bool) Keep build files (for debugging)
+# keep_build = False
+
+# (str) Command to run to clean the build environment
+# clean_build = True
